@@ -6,8 +6,8 @@ The weekly event has outgrown its schedule. Three games to 15, then one game to 
 death all compressed the match, but the last two removed deuce and the three-set strategic layer that
 players value. This project asks a narrower question: which scoring format gives the most badminton
 per hour? It answers with a point-level probability model, an exact game/match law, and a Monte Carlo
-tournament simulation. The technical report states the analysis; the two-page proposal in `proposal/`
-is the version to hand to the organizers.
+tournament simulation. The technical report states the analysis; the two-page proposal in `proposal/` is the version to hand
+to the organizers; the explainer in `explainer/` is the first-principles version for a general reader.
 
 **Headline result.** At a realistic club skill spread, **three sets of 11 with deuce to 15 cost the
 same time as one set to 25 sudden death** (3.76 h vs 3.66 h median for 24 players in four pools of six
@@ -26,9 +26,11 @@ uv run pytest -q                      # 22 tests
 uv run python -m lightning_rounds     # metrics + tournament results -> results/
 uv run python -m lightning_rounds.figures   # figures/ (needs results/)
 uv run python -m lightning_rounds.deck_figures   # deck exhibit versions
+uv run python -m lightning_rounds.explainer_figures   # explainer figures
 typst compile --root . report/report.typ report/report.pdf
 typst compile --root . proposal/proposal.typ proposal/proposal.pdf
 typst compile --root . deck/deck.typ deck/deck.pdf
+typst compile --root . explainer/explainer.typ explainer/explainer.pdf
 ```
 
 If you run inside a sandbox that blocks `~/.cache`, keep the caches in the repository:
@@ -54,6 +56,7 @@ export UV_CACHE_DIR="$PWD/.uv-cache" MPLCONFIGDIR="$PWD/.cache/mpl"
 | `report/report.typ`, `report/report.pdf` | the three-page technical report and its appendix |
 | `proposal/proposal.typ`, `proposal/proposal.pdf` | the two-page organizer-facing proposal |
 | `deck/deck.typ`, `deck/deck.pdf`, `deck/storyboard.md`, `deck/design-notes.md` | the 10-slide MBB-style client deck, its ghost-deck storyline and design rationale |
+| `explainer/explainer.typ`, `explainer/explainer.pdf` | the first-principles explainer: The Scoreboard Is a Random Walk |
 
 Results are written to `results/` and are deterministic: seed 2026, 1,200 simulated evenings per main
 scenario, 40,000 simulated matches per format for the distributions. `results/metadata.json` records
