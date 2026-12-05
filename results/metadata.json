@@ -1,0 +1,47 @@
+{
+  "seed": 2026,
+  "spread": 0.45,
+  "timing": {
+    "seconds_per_point": 20.0,
+    "seconds_per_match": 60.0,
+    "seconds_per_set": 30.0
+  },
+  "deadline_minutes": 210.0,
+  "match_samples": 40000,
+  "n_formats": 10,
+  "scenarios": [
+    {
+      "key": "pools",
+      "label": "24 players \u00b7 4 pools of 6 \u00b7 4 courts",
+      "n_players": 24,
+      "n_groups": 4,
+      "courts": 4,
+      "reps": 1200
+    },
+    {
+      "key": "single16",
+      "label": "16 players \u00b7 one round robin \u00b7 4 courts",
+      "n_players": 16,
+      "n_groups": 1,
+      "courts": 4,
+      "reps": 600
+    },
+    {
+      "key": "single24",
+      "label": "24 players \u00b7 one round robin \u00b7 4 courts",
+      "n_players": 24,
+      "n_groups": 1,
+      "courts": 4,
+      "reps": 300
+    }
+  ],
+  "python": "3.15.2",
+  "platform": "macOS-15.6.1-arm64-arm-64bit-Mach-O",
+  "numpy": "2.5.5",
+  "commands": {
+    "experiment": "uv run python -m lightning_rounds",
+    "tests": "uv run pytest -q",
+    "figures": "uv run python -m lightning_rounds.figures",
+    "report": "typst compile --root . report/report.typ report/report.pdf"
+  }
+}

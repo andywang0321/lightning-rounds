@@ -1,0 +1,22 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# MacOS
+.DS_Store
+
+# uv workspace caches (sandbox-friendly)
+.uv-cache/
+.uv-python/
+.cache/
+
+# Test and lint caches
+.pytest_cache/
+.ruff_cache/
