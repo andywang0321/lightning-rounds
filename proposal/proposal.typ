@@ -67,10 +67,11 @@ game is played only at 1–1. Examples: 11–7, 12–10, 15–14.
 
 = What it costs, and what we get back
 
-The proposed format costs about *20 seconds per match* compared with the current one — 3.8 hours
-instead of 3.7 for the evening — which is within the normal variation of an evening. It gives back deuce — roughly one match in five has at
-least one deuce, and nearly two in five when the players are evenly matched — and a deciding third
-game in half of evenly matched matches. Standings are slightly fairer than now.
+The proposed format keeps the typical evening essentially unchanged: 3.8 hours against 3.7 today,
+inside normal week-to-week variation. The real change is what players get back. Deuce returns — roughly
+one match in five has at least one deuce, and nearly two in five when the players are evenly matched —
+and a deciding third game is played in half of evenly matched matches. Standings are slightly fairer
+than now.
 
 If time is the hard constraint, *3×9 to 13* is about 15% faster and keeps both deuce and three sets.
 The bigger lever is pool size: 24 players in one round-robin pool need about 19 hours, while four
