@@ -84,7 +84,9 @@ def figure_tournament() -> None:
 def figure_proposal() -> None:
     """Plain-language version of the tournament result for the organizer proposal."""
     style()
-    rows = [row for row in read_rows("tournament_summary.csv") if row["scenario"] == "pools"]
+    rows = [
+        row for row in read_rows("tournament_summary.csv") if row["scenario"] == "pools"
+    ]
     chosen = ["1x25sd", "3x11d", "3x9d", "3x7d", "1x21d", "3x15d"]
     by_key = {row["format"]: row for row in rows}
     rows = [by_key[key] for key in chosen]
@@ -108,7 +110,14 @@ def figure_proposal() -> None:
     y = np.arange(len(rows))
     p50 = np.array([float(row["p50_hours"]) for row in rows])
     p90 = np.array([float(row["p90_hours"]) for row in rows])
-    ax.hlines(y, p50, p90, color=[colours[row["format"]] for row in rows], linewidth=2.2, alpha=0.35)
+    ax.hlines(
+        y,
+        p50,
+        p90,
+        color=[colours[row["format"]] for row in rows],
+        linewidth=2.2,
+        alpha=0.35,
+    )
     bars = ax.barh(
         y,
         p50,
@@ -132,7 +141,9 @@ def figure_proposal() -> None:
     ax.invert_yaxis()
     ax.set_xlim(0, 6.2)
     ax.set_xlabel("time to finish a 24-player evening (hours)")
-    ax.set_title("A typical evening is the same length as now", loc="left", fontsize=11.5, pad=18)
+    ax.set_title(
+        "A typical evening is the same length as now", loc="left", fontsize=11.5, pad=18
+    )
     ax.text(
         0.0,
         1.0,

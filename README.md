@@ -25,8 +25,10 @@ uv sync
 uv run pytest -q                      # 22 tests
 uv run python -m lightning_rounds     # metrics + tournament results -> results/
 uv run python -m lightning_rounds.figures   # figures/ (needs results/)
+uv run python -m lightning_rounds.deck_figures   # deck exhibit versions
 typst compile --root . report/report.typ report/report.pdf
 typst compile --root . proposal/proposal.typ proposal/proposal.pdf
+typst compile --root . deck/deck.typ deck/deck.pdf
 ```
 
 If you run inside a sandbox that blocks `~/.cache`, keep the caches in the repository:
@@ -51,6 +53,7 @@ export UV_CACHE_DIR="$PWD/.uv-cache" MPLCONFIGDIR="$PWD/.cache/mpl"
 | `tests/` | executable specification for the laws, scheduler and simulator |
 | `report/report.typ`, `report/report.pdf` | the three-page technical report and its appendix |
 | `proposal/proposal.typ`, `proposal/proposal.pdf` | the two-page organizer-facing proposal |
+| `deck/deck.typ`, `deck/deck.pdf`, `deck/storyboard.md`, `deck/design-notes.md` | the 10-slide MBB-style client deck, its ghost-deck storyline and design rationale |
 
 Results are written to `results/` and are deterministic: seed 2026, 1,200 simulated evenings per main
 scenario, 40,000 simulated matches per format for the distributions. `results/metadata.json` records
