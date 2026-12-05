@@ -22,6 +22,8 @@
   ]
   #v(2pt)
   #text(size: 8.4pt)[Andy Wang · December 2026]
+  #v(1pt)
+  #text(size: 8.2pt)[Code and results: #link("https://github.com/andywang0321/lightning-rounds")[github.com/andywang0321/lightning-rounds]]
 ]
 
 This report chooses a match format for a time-constrained community badminton round robin. It models

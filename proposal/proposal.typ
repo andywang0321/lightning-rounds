@@ -20,7 +20,7 @@
     A short proposal for the organizers of the weekly round-robin tournament
   ]
   #v(2pt)
-  #text(size: 8.6pt)[Andy Wang · December 2026 · technical report attached]
+  #text(size: 8.6pt)[Andy Wang · December 2026 · #link("https://github.com/andywang0321/lightning-rounds")[github.com/andywang0321/lightning-rounds]]
 ]
 
 #v(6pt)
